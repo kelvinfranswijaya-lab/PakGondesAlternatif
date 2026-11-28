@@ -104,7 +104,7 @@ function Beranda() {
       <section className="hero-editorial py-4 py-lg-5">
         <div className="container">
           <div className="row align-items-center g-4 g-lg-5">
-            <div className="col-12 col-lg-6 text-center text-lg-start">
+            <div className="col-12 col-lg-5 text-center text-lg-start">
               <p className="section-kicker mb-2">
                 Sambal Uleg Bawang &amp; Rawit Merah Asli
               </p>
@@ -157,7 +157,7 @@ function Beranda() {
               </div>
             </div>
 
-            <div className="col-12 col-lg-6">
+            <div className="col-12 col-lg-7">
               <div className="hero-plate-wrap">
                 <img
                   className="hero-cobek-img"

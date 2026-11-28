@@ -226,7 +226,7 @@ h4,
 
 .hero-plate-wrap {
   position: relative;
-  max-width: 520px;
+  max-width: 640px;
   margin-inline: auto;
 }
 
@@ -638,7 +638,7 @@ h4,
 
 @media (min-width: 576px) and (max-width: 991.98px) {
   .hero-plate-wrap {
-    max-width: 400px;
+    max-width: 480px;
   }
 }
 
@@ -652,7 +652,7 @@ h4,
   }
 
   .hero-plate-wrap {
-    max-width: 300px;
+    max-width: min(100%, 380px);
   }
 
   .hero-discount-card {
