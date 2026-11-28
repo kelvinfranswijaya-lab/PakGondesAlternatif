@@ -298,6 +298,14 @@ h4,
   border: 1px dashed #dac4be;
 }
 
+.card-surface {
+  background-color: var(--pg-surface);
+  color: var(--pg-ink);
+  border: 1px solid var(--pg-line);
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 24px rgba(27, 24, 23, 0.04);
+}
+
 .card-elevated {
   background-color: var(--pg-surface);
   color: var(--pg-ink);

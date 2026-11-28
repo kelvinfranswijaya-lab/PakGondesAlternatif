@@ -8,11 +8,8 @@ import './index.css'
 import './style.css'
 import App from './App.jsx'
 
-// createRoot menghubungkan React ke elemen HTML dengan id="root".
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    {/* Menampilkan elemen JSX App beserta isi atau propertinya. */}
     <App />
-  {/* Menutup elemen JSX berikut. */}
-  </StrictMode>
+  </StrictMode>,
 )

@@ -1,311 +1,183 @@
 /* Contoh stylesheet bawaan komponen: digunakan sebagai referensi komponen counter dan hero. */
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 .counter {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   font-size: 16px;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   padding: 5px 10px;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   border-radius: 5px;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   color: var(--accent);
-  /* Menetapkan properti gaya pada pemilih berikut. */
   background: var(--accent-bg);
-  /* Menetapkan properti gaya pada pemilih berikut. */
   border: 2px solid transparent;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   transition: border-color 0.3s;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   margin-bottom: 24px;
 
-  /* Menetapkan properti gaya pada pemilih berikut. */
   &:hover {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border-color: var(--accent-border);
   }
-  /* Menetapkan properti gaya pada pemilih berikut. */
   &:focus-visible {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     outline: 2px solid var(--accent);
-    /* Menetapkan properti gaya pada pemilih berikut. */
     outline-offset: 2px;
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 .hero {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   position: relative;
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .base,
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .framework,
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .vite {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     inset-inline: 0;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     margin: 0 auto;
   }
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .base {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     width: 170px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     position: relative;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     z-index: 0;
   }
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .framework,
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .vite {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     position: absolute;
   }
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .framework {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     z-index: 1;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     top: 34px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     height: 28px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      /* Melanjutkan aturan gaya CSS berikut. */
-      scale(1.4);
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg) scale(1.4);
   }
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .vite {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     z-index: 0;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     top: 107px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     height: 26px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     width: auto;
-    /* Menetapkan properti gaya pada pemilih berikut. */
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      /* Melanjutkan aturan gaya CSS berikut. */
-      scale(0.8);
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg) scale(0.8);
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 #center {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   display: flex;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   flex-direction: column;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   gap: 25px;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   place-content: center;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   place-items: center;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   flex-grow: 1;
 
-  /* Menetapkan aturan tata letak atau kondisi CSS berikut. */
   @media (max-width: 1024px) {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     padding: 32px 20px 24px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     gap: 18px;
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 #next-steps {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   display: flex;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   border-top: 1px solid var(--border);
-  /* Menetapkan properti gaya pada pemilih berikut. */
   text-align: left;
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   & > div {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     flex: 1 1 0;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     padding: 32px;
-    /* Menetapkan aturan tata letak atau kondisi CSS berikut. */
     @media (max-width: 1024px) {
-      /* Menetapkan properti gaya pada pemilih berikut. */
       padding: 24px 20px;
     }
   }
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .icon {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     margin-bottom: 16px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     width: 22px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     height: 22px;
   }
 
-  /* Menetapkan aturan tata letak atau kondisi CSS berikut. */
   @media (max-width: 1024px) {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     flex-direction: column;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     text-align: center;
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 #docs {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   border-right: 1px solid var(--border);
 
-  /* Menetapkan aturan tata letak atau kondisi CSS berikut. */
   @media (max-width: 1024px) {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border-right: none;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border-bottom: 1px solid var(--border);
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 #next-steps ul {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   list-style: none;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   padding: 0;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   display: flex;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   gap: 8px;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   margin: 32px 0 0;
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   .logo {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     height: 18px;
   }
 
-  /* Menentukan pemilih elemen yang menerima gaya berikut. */
   a {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     color: var(--text-h);
-    /* Menetapkan properti gaya pada pemilih berikut. */
     font-size: 16px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border-radius: 6px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     background: var(--social-bg);
-    /* Menetapkan properti gaya pada pemilih berikut. */
     display: flex;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     padding: 6px 12px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     align-items: center;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     gap: 8px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     text-decoration: none;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     transition: box-shadow 0.3s;
 
-    /* Menetapkan properti gaya pada pemilih berikut. */
     &:hover {
-      /* Menetapkan properti gaya pada pemilih berikut. */
       box-shadow: var(--shadow);
     }
-    /* Menentukan pemilih elemen yang menerima gaya berikut. */
     .button-icon {
-      /* Menetapkan properti gaya pada pemilih berikut. */
       height: 18px;
-      /* Menetapkan properti gaya pada pemilih berikut. */
       width: 18px;
     }
   }
 
-  /* Menetapkan aturan tata letak atau kondisi CSS berikut. */
   @media (max-width: 1024px) {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     margin-top: 20px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     flex-wrap: wrap;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     justify-content: center;
 
-    /* Menentukan pemilih elemen yang menerima gaya berikut. */
     li {
-      /* Menetapkan properti gaya pada pemilih berikut. */
       flex: 1 1 calc(50% - 8px);
     }
 
-    /* Menentukan pemilih elemen yang menerima gaya berikut. */
     a {
-      /* Menetapkan properti gaya pada pemilih berikut. */
       width: 100%;
-      /* Menetapkan properti gaya pada pemilih berikut. */
       justify-content: center;
-      /* Menetapkan properti gaya pada pemilih berikut. */
       box-sizing: border-box;
     }
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 #spacer {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   height: 88px;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   border-top: 1px solid var(--border);
-  /* Menetapkan aturan tata letak atau kondisi CSS berikut. */
   @media (max-width: 1024px) {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     height: 48px;
   }
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 .ticks {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   position: relative;
-  /* Menetapkan properti gaya pada pemilih berikut. */
   width: 100%;
 
-  /* Menetapkan properti gaya pada pemilih berikut. */
   &::before,
-  /* Menetapkan properti gaya pada pemilih berikut. */
   &::after {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     content: '';
-    /* Menetapkan properti gaya pada pemilih berikut. */
     position: absolute;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     top: -4.5px;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border: 5px solid transparent;
   }
 
-  /* Menetapkan properti gaya pada pemilih berikut. */
   &::before {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     left: 0;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border-left-color: var(--border);
   }
-  /* Menetapkan properti gaya pada pemilih berikut. */
   &::after {
-    /* Menetapkan properti gaya pada pemilih berikut. */
     right: 0;
-    /* Menetapkan properti gaya pada pemilih berikut. */
     border-right-color: var(--border);
   }
 }

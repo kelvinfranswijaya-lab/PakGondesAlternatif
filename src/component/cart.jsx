@@ -89,7 +89,7 @@ function Cart() {
         <div className="container">
           {order ? (
             <div className="cart-receipt-wrap">
-              <article className="card card-elevated p-4 cart-receipt" aria-labelledby="receipt-title">
+              <article className="card card-surface p-4 cart-receipt" aria-labelledby="receipt-title">
                 <div className="text-center border-bottom pb-3 mb-3">
                   <h2 id="receipt-title" className="h3 mb-1">Ayam Pak Gondesss</h2>
                   <p className="small text-secondary mb-2">Jl. Dr. Susilo Raya No. 42, Grogol</p>
@@ -175,7 +175,7 @@ function Cart() {
               {printError && <p className="alert alert-warning mt-3 mb-0 text-center" role="alert">{printError}</p>}
             </div>
           ) : items.length === 0 ? (
-            <div className="card card-elevated p-5 text-center mx-auto" style={{ maxWidth: '520px' }}>
+            <div className="card card-surface p-5 text-center mx-auto" style={{ maxWidth: '520px' }}>
               <i className="bi bi-basket3 fs-1 text-danger mb-2" aria-hidden="true" />
               <h2 className="h4">Keranjang masih kosong</h2>
               <p className="text-secondary mb-4">
@@ -192,7 +192,7 @@ function Cart() {
           ) : (
             <div className="row g-4 align-items-start">
               <div className="col-lg-7">
-                <div className="card card-elevated p-3 p-md-4">
+                <div className="card card-surface p-3 p-md-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
                     <h2 className="h4 mb-0">Daftar Pesanan ({items.length} jenis)</h2>
                     <button
@@ -267,7 +267,7 @@ function Cart() {
               </div>
 
               <div className="col-lg-5">
-                <form className="card card-elevated p-4 sticky-lg-top" style={{ top: '90px' }} onSubmit={placeOrder}>
+                <form className="card card-surface p-4 sticky-lg-top" style={{ top: '90px' }} onSubmit={placeOrder}>
                   <h2 className="h4 mb-3">Detail Pemesan</h2>
                   <div className="mb-3">
                     <label className="form-label" htmlFor="customer-name">Nama Lengkap <span className="text-danger">*</span></label>

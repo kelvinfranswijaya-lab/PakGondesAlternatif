@@ -102,7 +102,7 @@ function KontakPesan() {
           <div className="row g-4 align-items-start">
             <div className="col-lg-8">
               {order ? (
-                <section className="card card-elevated p-4" aria-labelledby="order-success-title">
+                <section className="card card-surface p-4" aria-labelledby="order-success-title">
                   <span className="badge bg-success align-self-start mb-2">Pesanan berhasil dicatat</span>
                   <h2 id="order-success-title" className="mb-2">Pesanan Anda Sudah Masuk</h2>
                   <p className="mb-1">Nomor pesanan: <strong>{order.id}</strong></p>
@@ -138,7 +138,7 @@ function KontakPesan() {
                   {printError && <p className="alert alert-warning mt-3 mb-0" role="alert">{printError}</p>}
                 </section>
               ) : (
-                <form className="card card-elevated p-4" onSubmit={submitOrder}>
+                <form className="card card-surface p-4" onSubmit={submitOrder}>
                   <p className="section-kicker mb-2">
                     Formulir Pesan Cepat / Reservasi
                   </p>
@@ -319,7 +319,7 @@ function KontakPesan() {
 
             <aside className="col-lg-4">
               <div className="d-flex flex-column gap-4">
-                <div className="card card-elevated p-0 overflow-hidden">
+                <div className="card card-surface p-0 overflow-hidden">
                   <div className="ratio ratio-4x3">
                     <iframe
                       title="Lokasi Ayam Pak Gondesss, Jl. Dr. Susilo Raya No. 42, Grogol"
@@ -332,7 +332,7 @@ function KontakPesan() {
                   </div>
                 </div>
 
-                <div className="card card-elevated p-4">
+                <div className="card card-surface p-4">
                   <p className="section-kicker mb-2">Fast Response</p>
                   <h2 className="h4 mb-3">Kontak &amp; Jam Layanan</h2>
                   <div className="d-flex justify-content-between align-items-start gap-3 border-bottom py-2">

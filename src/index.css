@@ -1,12 +1,8 @@
 /* Aturan dasar memberi tinggi minimum pada root React agar halaman dapat memenuhi layar. */
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 body {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   margin: 0;
 }
 
-/* Menentukan pemilih elemen yang menerima gaya berikut. */
 #root {
-  /* Menetapkan properti gaya pada pemilih berikut. */
   min-height: 100vh;
 }
