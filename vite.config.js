@@ -1,17 +1,14 @@
-// Konfigurasi Vite mengatur plugin React dan base URL agar aplikasi berfungsi di server lokal maupun GitHub Pages.
+// Konfigurasi Vite mengatur plugin React dan base URL otomatis dari nama repository GitHub Actions.
 import react from '@vitejs/plugin-react'
-// Mengimpor pembuat konfigurasi Vite.
 import { defineConfig } from 'vite'
+
+const repoName = process.env.GITHUB_REPOSITORY?.split('/')[1]
+const isUserPagesRepo = repoName?.endsWith('.github.io')
 
 // https://vite.dev/config/
 export default defineConfig({
-  // Mengaktifkan plugin React pada proses pengembangan dan build.
   plugins: [react()],
-  // Menentukan base URL berbeda untuk GitHub Actions dan penggunaan lokal.
-  base: process.env.GITHUB_ACTIONS === 'true'
-    // Memilih base URL khusus ketika build dijalankan oleh GitHub Actions.
-    ? '/Pak-Gondes-React-plus-ADMIN-DAN-Keranjang/'
-    // Memilih base URL utama untuk server atau deployment biasa.
+  base: process.env.GITHUB_ACTIONS === 'true' && repoName && !isUserPagesRepo
+    ? `/${repoName}/`
     : '/',
-// Melengkapi objek konfigurasi Vite berikut.
 })
